@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Risha Alam | Business Analytics Researcher</title>
+<meta name="description" content="Risha Alam is a business analytics researcher working on ensemble machine learning, predictive analytics and AI-driven anomaly detection for secure, reliable business intelligence.">
+<meta property="og:title" content="Risha Alam | Business Analytics Researcher">
+<meta property="og:description" content="Machine learning, predictive analytics and AI-driven anomaly detection for secure business intelligence.">
+<meta property="og:image" content="risha-alam.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d3b4a'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23f4efe8' text-anchor='middle'%3ERA%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f7f4ef;
+    --surface: #ffffff;
+    --ink: #1c2a33;
+    --muted: #5b6770;
+    --line: #e3ddd4;
+    --accent: #1d3b4a;
+    --accent-2: #9a5b3c;
+    --chip: #efe8de;
+    --serif: "Iowan Old Style", "Charter", "Palatino Linotype", Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --max: 1080px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:hover { color: var(--accent-2); }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  /* header */
+  header.top { position: sticky; top: 0; z-index: 10; background: rgba(247,244,239,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brand { font: 600 18px var(--serif); color: var(--ink); text-decoration: none; letter-spacing: .2px; }
+  nav a { color: var(--muted); text-decoration: none; font-size: 14px; margin-left: 22px; }
+  nav a:hover { color: var(--ink); }
+
+  /* hero */
+  .hero { padding: 72px 0 56px; }
+  .hero .wrap { display: grid; grid-template-columns: 280px 1fr; gap: 56px; align-items: center; }
+  .portrait { width: 280px; height: 280px; border-radius: 18px; object-fit: cover; box-shadow: 0 1px 0 var(--line), 0 18px 40px -24px rgba(28,42,51,.45); }
+  .eyebrow { font-size: 13px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--accent-2); font-weight: 600; margin: 0 0 10px; }
+  h1 { font: 600 52px/1.08 var(--serif); margin: 0 0 16px; letter-spacing: -.5px; }
+  .lede { font-size: 19px; color: #33424c; max-width: 620px; margin: 0 0 24px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 500; }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { background: #142c38; color: #fff; }
+  .btn svg { width: 16px; height: 16px; fill: currentColor; }
+
+  /* stats */
+  .stats { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--surface); }
+  .stats .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .stat { padding: 26px 8px; text-align: center; }
+  .stat + .stat { border-left: 1px solid var(--line); }
+  .stat b { display: block; font: 600 34px/1.1 var(--serif); color: var(--accent); }
+  .stat span { font-size: 13.5px; color: var(--muted); }
+  .asof { text-align: right; font-size: 12px; color: var(--muted); padding: 6px 0 0; }
+
+  /* sections */
+  section.block { padding: 72px 0 8px; scroll-margin-top: 48px; }
+  footer { scroll-margin-top: 60px; }
+  h2 { font: 600 30px/1.2 var(--serif); margin: 0 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 32px; max-width: 700px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
+  .card h3 { font: 600 19px/1.3 var(--serif); margin: 0 0 8px; }
+  .card p { margin: 0; color: #3b4952; font-size: 15px; }
+  .num { font: 600 13px var(--sans); color: var(--accent-2); letter-spacing: 1px; margin-bottom: 10px; display: block; }
+
+  /* findings */
+  .findings { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .finding { border-left: 3px solid var(--accent-2); padding: 4px 0 4px 18px; }
+  .finding b { font: 600 26px var(--serif); color: var(--ink); }
+  .finding p { margin: 4px 0 0; color: #3b4952; font-size: 15px; }
+
+  /* publications */
+  .pubs { list-style: none; margin: 0; padding: 0; }
+  .pubs li { padding: 18px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 64px 1fr; gap: 16px; }
+  .pubs li:last-child { border-bottom: 1px solid var(--line); }
+  .year { font: 600 15px var(--serif); color: var(--accent-2); padding-top: 2px; }
+  .ptitle { font-weight: 600; color: var(--ink); text-decoration: none; }
+  .ptitle:hover { text-decoration: underline; }
+  .meta { color: var(--muted); font-size: 14.5px; margin-top: 2px; }
+  .tag { display: inline-block; font-size: 12px; background: var(--chip); color: #6b4a36; border-radius: 6px; padding: 1px 8px; margin-left: 6px; vertical-align: 1px; }
+
+  /* software */
+  .repo h3 a { color: var(--ink); text-decoration: none; }
+  .repo h3 a:hover { color: var(--accent); }
+  .tools { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .tools code { font: 12.5px ui-monospace, SFMono-Regular, Consolas, monospace; background: var(--chip); border-radius: 6px; padding: 3px 8px; color: #4a3a2e; }
+  .proj { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; display: block; }
+
+  /* timeline */
+  .cols { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; }
+  .tl { list-style: none; margin: 0; padding: 0; }
+  .tl li { padding: 0 0 22px 22px; position: relative; border-left: 2px solid var(--line); }
+  .tl li:last-child { padding-bottom: 0; }
+  .tl li::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
+  .tl li.now::before { background: var(--accent); }
+  .tl b { display: block; }
+  .tl span { color: var(--muted); font-size: 14.5px; }
+  h3.col { font: 600 20px var(--serif); margin: 0 0 18px; }
+
+  /* footer */
+  footer { margin-top: 88px; background: var(--accent); color: #d9e2e6; }
+  footer .wrap { padding: 48px 24px; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+  footer h2 { color: #fff; margin: 0 0 6px; }
+  footer p { margin: 0; }
+  footer .btn { background: transparent; color: #fff; border-color: rgba(255,255,255,.35); }
+  footer .btn:hover { border-color: #fff; color: #fff; }
+  .fine { font-size: 12.5px; color: #9fb3bd; padding: 0 24px 28px; max-width: var(--max); margin: 0 auto; }
+
+  @media (max-width: 860px) {
+    nav { display: none; }
+    .hero { padding: 44px 0 36px; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 28px; }
+    .portrait { width: 180px; height: 180px; }
+    h1 { font-size: 40px; }
+    .lede { font-size: 17px; }
+    .stats .wrap { grid-template-columns: repeat(2, 1fr); }
+    .stat:nth-child(3) { border-left: 0; }
+    .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .grid3, .grid2, .findings, .cols { grid-template-columns: 1fr; }
+    section.block { padding-top: 56px; }
+    .pubs li { grid-template-columns: 44px 1fr; gap: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">Risha Alam</a>
+    <nav aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#software">Software</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <img class="portrait" src="risha-alam.jpg" alt="Portrait of Risha Alam" width="280" height="280">
+      <div>
+        <p class="eyebrow">Business Analytics Researcher</p>
+        <h1>Risha Alam</h1>
+        <p class="lede">I apply ensemble machine learning, predictive analytics and AI-driven anomaly detection to build secure, reliable business intelligence for financial and operational decisions: detecting fraud and risk, protecting financial data, and keeping operations and infrastructure running.</p>
+        <div class="links">
+          <a class="btn primary" href="https://scholar.google.com/citations?user=ss4k7aQAAAAJ" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.18 9.4v3.6L12 19l6.18-3v-3.6L12 15.6l-6.18-3.2z"/></svg>Google Scholar</a>
+          <a class="btn" href="https://www.linkedin.com/in/risha-alam" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.83v1.5h.05c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13v5.43h-4v-4.82c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.9h-4v-11z"/></svg>LinkedIn</a>
+          <a class="btn" href="https://github.com/rishaalam43" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="Research record at a glance">
+    <div class="wrap">
+      <div class="stat"><b>248</b><span>Google Scholar citations</span></div>
+      <div class="stat"><b>7</b><span>h-index</span></div>
+      <div class="stat"><b>7 + 1</b><span>research articles and a book</span></div>
+      <div class="stat"><b>5</b><span>open-source projects</span></div>
+    </div>
+  </div>
+  <div class="wrap"><p class="asof">Citation figures from Google Scholar, December 2026.</p></div>
+
+  <section class="block" id="research">
+    <div class="wrap">
+      <h2>Research focus</h2>
+      <p class="sub">My work connects machine learning methods to the decisions that organizations make about money, data and equipment. Three questions run through it.</p>
+      <div class="grid3">
+        <div class="card"><span class="num">01</span><h3>Fraud and financial risk detection</h3><p>Ensemble models that stay accurate on rare, imbalanced events, with explanations an analyst can act on.</p></div>
+        <div class="card"><span class="num">02</span><h3>Financial data protection</h3><p>Which cybersecurity frameworks, privacy controls and governance practices actually protect financial data in cloud accounting and hybrid cloud systems.</p></div>
+        <div class="card"><span class="num">03</span><h3>Operational and infrastructure resilience</h3><p>Predictive maintenance and forecasting that anticipate equipment failures and demand shifts before they disrupt operations.</p></div>
+      </div>
+
+      <h3 class="col" style="margin-top:48px">Selected findings</h3>
+      <div class="findings">
+        <div class="finding"><b>91.2% vs 78.8%</b><p>Mean prediction accuracy of AI-driven geospatial models against non-geospatial models for predictive maintenance, in a meta-analysis of 52 studies covering 18,745 infrastructure units. The same analysis found 24.5% lower maintenance costs and 19.2% less downtime.</p></div>
+        <div class="finding"><b>8.6% forecast error</b><p>Ensemble models cut demand-forecasting error to as low as 8.6%, against 18.5% for traditional models, in a benchmark on about 5.8 million observations.</p></div>
+        <div class="finding"><b>72.4% &rarr; 88.9%</b><p>Fraud-detection recall rose from 72.4% to 88.9% with advanced models in the same digital-commerce benchmark.</p></div>
+        <div class="finding"><b>Controls that matter</b><p>Meta-analytic evidence on which security controls most strongly predict data protection and cybersecurity preparedness in cloud-based accounting systems.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="publications">
+    <div class="wrap">
+      <h2>Publications</h2>
+      <p class="sub">Peer-reviewed articles, most recent first. Each title links to the article's DOI.</p>
+      <ul class="pubs">
+        <li><span class="year">2026</span><div>
+          <a class="ptitle" href="https://doi.org/10.63125/2hj6p796" target="_blank" rel="noopener">A Comparative Study of Machine Learning Models for Predictive Business Analytics in Digital Commerce (2018&ndash;2026)</a>
+          <div class="meta">R. Alam &middot; <i>American Journal of Advanced Technology and Engineering Solutions</i>, 6(1), 545&ndash;582</div></div></li>
+        <li><span class="year">2025</span><div>
+          <a class="ptitle" href="https://doi.org/10.63125/b0yw2q91" target="_blank" rel="noopener">Impact of Random Forest and Ensemble Methods on Infection Trend Forecasting: A Quantitative Evaluation Using Global Post COVID-19 Data</a>
+          <div class="meta">R. Alam &middot; <i>ASRC Procedia: Global Perspectives in Science and Scholarship</i>, 1(1), 2570&ndash;2610 <span class="tag">Conference</span></div></div></li>
+        <li><span class="year">2025</span><div>
+          <a class="ptitle" href="https://doi.org/10.63125/ajcg2n60" target="_blank" rel="noopener">Strengthening United States Economic Competitiveness Through AI-Driven Workforce Transformation and Organizational Innovation Systems</a>
+          <div class="meta">H. Mahmood, R. Alam &middot; <i>American Journal of Interdisciplinary Studies</i>, 6(3), 215&ndash;253</div></div></li>
+        <li><span class="year">2024</span><div>
+          <a class="ptitle" href="https://doi.org/10.63125/qcy0cj46" target="_blank" rel="noopener">Hybrid Cloud Security and Compliance in U.S. Enterprises: Addressing Data Privacy Risks and Governance Challenges</a>
+          <div class="meta">H. M. M. Uddin, R. Alam &middot; <i>American Journal of Scholarly Research and Innovation</i>, 3(1), 153&ndash;197</div></div></li>
+        <li><span class="year">2023</span><div>
+          <a class="ptitle" href="https://doi.org/10.63125/rayrex49" target="_blank" rel="noopener">A Meta-Analysis of AI-Driven Geospatial Analytics for Predictive Maintenance of Critical Infrastructure in Developing Economies</a>
+          <div class="meta">R. Alam, K. M. K. Ahsan &middot; <i>International Journal of Scientific Interdisciplinary Research</i>, 4(4), 375&ndash;412</div></div></li>
+        <li><span class="year">2023</span><div>
+          <a class="ptitle" href="https://doi.org/10.63125/zb0h3n85" target="_blank" rel="noopener">Cloud-Based Accounting Systems and Cybersecurity Frameworks for Financial Data Protection in Emerging Economies: A Meta-Analysis</a>
+          <div class="meta">R. Alam, M. S. Akter &middot; <i>International Journal of Business and Economics Insights</i>, 3(4), 26&ndash;64</div></div></li>
+        <li><span class="year">2022</span><div>
+          <a class="ptitle" href="https://doi.org/10.63125/gm63q956" target="_blank" rel="noopener">The Role of IoT-Driven Energy Analytics in Improving Operational Efficiency and Sustainability in Modern Industrial Facilities</a>
+          <div class="meta">M. A. A. S. Arju, R. Alam &middot; <i>American Journal of Interdisciplinary Studies</i>, 3(4), 807&ndash;841</div></div></li>
+      </ul>
+
+      <div class="grid2" style="margin-top:32px">
+        <div class="card"><span class="proj">Book &middot; 2026</span><h3><i>Application of Financial Machine Learning</i></h3><p>First-listed author. Geh Press, 2026. ISBN 979-8-950819-98-8. Covers financial data engineering, predictive modeling, financial risk modeling and fraud analytics, and explainable AI, ethics and regulatory compliance in finance.</p></div>
+        <div class="card"><span class="proj">Patent application &middot; 2026</span><h3>AI Based Data Science Observation Method and Process</h3><p>Co-inventor. Indian patent application No. 202611098860, filed August 15, 2026 and published October 16, 2026. A method combining real-time data ingestion, AI anomaly detection, predictive modeling and automated alerting.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="software">
+    <div class="wrap">
+      <h2>Open-source software</h2>
+      <p class="sub">Five Python projects with ten command-line tools, released under the MIT license in December 2026. Each has a test suite that runs automatically on GitHub and no dependencies beyond Python.</p>
+      <div class="grid3">
+        <div class="card repo"><span class="proj">Fraud and risk</span><h3><a href="https://github.com/rishaalam43/fraud-ensemble" target="_blank" rel="noopener">fraud-ensemble</a></h3><p>A class-imbalance-aware random forest for fraud detection, with a short reason code for every alert.</p><div class="tools"><code>ensemblefraud</code><code>fraudscore</code></div></div>
+        <div class="card repo"><span class="proj">Fraud and risk</span><h3><a href="https://github.com/rishaalam43/txn-sentinel" target="_blank" rel="noopener">txn-sentinel</a></h3><p>Streaming anomaly alerts for transactions and integrity tests for ledgers: Benford&rsquo;s law, duplicates, segregation of duties.</p><div class="tools"><code>streamguard</code><code>ledgercheck</code></div></div>
+        <div class="card repo"><span class="proj">Data protection</span><h3><a href="https://github.com/rishaalam43/cloud-finguard" target="_blank" rel="noopener">cloud-finguard</a></h3><p>Readiness scoring for the security controls that protect financial data in cloud accounting systems, plus access-log review.</p><div class="tools"><code>controlscore</code><code>accessaudit</code></div></div>
+        <div class="card repo"><span class="proj">Resilience</span><h3><a href="https://github.com/rishaalam43/maintain-ai" target="_blank" rel="noopener">maintain-ai</a></h3><p>Sensor condition monitoring with EWMA and CUSUM charts, and failure-risk ranking for equipment fleets.</p><div class="tools"><code>sensorwatch</code><code>failcast</code></div></div>
+        <div class="card repo"><span class="proj">Resilience</span><h3><a href="https://github.com/rishaalam43/bi-forecast-lab" target="_blank" rel="noopener">bi-forecast-lab</a></h3><p>Backtested comparison of forecasting methods, and subscription KPI tracking (MRR, ARR, churn, retention) with anomaly flags.</p><div class="tools"><code>forecastbench</code><code>kpitrack</code></div></div>
+        <div class="card" style="display:flex;flex-direction:column;justify-content:center;background:var(--chip);border-color:var(--chip)"><h3>All projects</h3><p style="margin-bottom:14px">Source code, documentation and synthetic example data.</p><div><a class="btn" href="https://github.com/rishaalam43?tab=repositories" target="_blank" rel="noopener">View on GitHub</a></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="experience">
+    <div class="wrap cols">
+      <div>
+        <h3 class="col">Experience</h3>
+        <ul class="tl">
+          <li class="now"><b>Business Analyst</b><span>NEWGEN IT Solutions LLC &middot; current</span></li>
+          <li><b>Data Analyst</b><span>Benda Infotech</span></li>
+          <li><b>Junior Data Engineer Intern</b><span>LegoIO LLC</span></li>
+          <li><b>Trainee Officer</b><span>Rhymer Chemical Industries Limited</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="col">Education</h3>
+        <ul class="tl">
+          <li><b>M.S. in Business Analytics</b><span>Southern New Hampshire University &middot; 2024</span></li>
+          <li><b>B.B.A. in Finance and Human Resource Management</b><span>North South University, Bangladesh &middot; 2021</span></li>
+        </ul>
+        <h3 class="col" style="margin-top:36px">Peer review</h3>
+        <p style="margin:0;color:#3b4952">Reviewer since 2024 for the <i>American Journal of Data Science and Analytics</i>, the <i>Journal of Sustainable Development and Policy</i>, and the <i>International Journal of Scientific Interdisciplinary Research</i>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Get in touch</h2>
+      <p>For research collaboration, reviewing or speaking, reach me on LinkedIn.</p>
+    </div>
+    <div class="links">
+      <a class="btn" href="https://www.linkedin.com/in/risha-alam" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://scholar.google.com/citations?user=ss4k7aQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+      <a class="btn" href="https://github.com/rishaalam43" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+  <p class="fine">&copy; 2026 Risha Alam</p>
+</footer>
+
+</body>
+</html>
